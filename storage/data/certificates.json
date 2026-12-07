@@ -1,0 +1,35 @@
+[
+  {
+    "id": "a65564b2-bd30-41a5-9282-07b71c43e5c7",
+    "title": "WhatsApp Image 2026 12 07 At 18.17.04",
+    "issuer": "PT Ganda Alam Makmur",
+    "year": "2026",
+    "category": "Sertifikasi Teknis",
+    "fileUrl": "/api/uploads/certificates/whatsapp-image-2026-12-07-at-181704-21bf0f8e.jpeg",
+    "fileName": "WhatsApp Image 2026-12-07 at 18.17.04.jpeg",
+    "fileType": "image",
+    "createdAt": "2026-12-07T11:23:37.652Z"
+  },
+  {
+    "id": "cdb10d2f-b2b9-4b74-9e31-cbe062417ed1",
+    "title": "WhatsApp Image 2026 12 07 At 18.18.22",
+    "issuer": "certiport",
+    "year": "2025",
+    "category": "Sertifikasi Teknis",
+    "fileUrl": "/api/uploads/certificates/whatsapp-image-2026-12-07-at-181822-25b26625.jpeg",
+    "fileName": "WhatsApp Image 2026-12-07 at 18.18.22.jpeg",
+    "fileType": "image",
+    "createdAt": "2026-12-07T11:23:37.652Z"
+  },
+  {
+    "id": "832b8d43-2466-4fc5-8c6c-28c840e6db36",
+    "title": "WhatsApp Image 2026 12 07 At 18.20.08",
+    "issuer": "dot",
+    "year": "2026",
+    "category": "Sertifikasi Teknis",
+    "fileUrl": "/api/uploads/certificates/whatsapp-image-2026-12-07-at-182008-a9eadddc.jpeg",
+    "fileName": "WhatsApp Image 2026-12-07 at 18.20.08.jpeg",
+    "fileType": "image",
+    "createdAt": "2026-12-07T11:23:37.652Z"
+  }
+]
