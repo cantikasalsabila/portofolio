@@ -3,7 +3,7 @@ import type { CertificateItem } from "@/types";
 export const certificates: CertificateItem[] = [
   {
     id: "pkl-ganda-alam-makmur",
-    title: "Sertifikat Praktik Kerja Industri - Web Developer",
+    title: "internship certificate - Web Developer",
     issuer: "PT Ganda Alam Makmur",
     year: "2026",
     category: "Sertifikasi Teknis",

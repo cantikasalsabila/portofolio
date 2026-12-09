@@ -83,7 +83,7 @@ export default function Projects() {
               <div className="p-3">
                 {p.image ? (
                   <div className="relative aspect-[16/10] overflow-hidden rounded-2xl bg-slate-100 ring-1 ring-inset ring-slate-200/70">
-                    <div className="p-3">
+                    <div className="h-full w-full object-contain bg-slate-100">
                     <ProjectPreview project={p} />
                   </div>
                   </div>

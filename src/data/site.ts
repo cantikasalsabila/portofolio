@@ -25,12 +25,12 @@ export const site: SiteConfig = {
   ],
 
   about: {
-    heading: "Berpikir dari proses bisnis sebelum menulis baris kode pertama",
-    body: "Sebagai mahasiswa Sistem Informasi Bisnis, saya terbiasa menjembatani kebutuhan pemangku kepentingan non-teknis dengan implementasi teknis. Setiap proyek dimulai dari pemetaan alur kerja, perancangan basis data relasional, hingga antarmuka yang intuitif.",
+    heading: "Memahami kebutuhan, baru membangun solusi",
+    body: "Sebagai mahasiswa Sistem Informasi Bisnis, saya tertarik pada pembuatan aplikasi yang sesuai dengan kebutuhan penggunanya. Dalam setiap proyek, saya berusaha memahami alur kerjanya terlebih dahulu, lalu merancang basis data dan antarmuka yang mudah digunakan.",
     info: [
       { label: "Pendidikan", value: "D4 Sistem Informasi Bisnis, Polinema" },
       { label: "Fokus Utama", value: "Full Stack & Sistem Bisnis" },
-      { label: "Domisili", value: "Malang, ID" },
+      { label: "Domisili", value: "Malang" },
     ],
   },
 
@@ -64,7 +64,7 @@ export const site: SiteConfig = {
       problem: "Pencarian dan pengelolaan informasi kos masih tersebar dan tidak terpusat.",
       solution: "Membangun platform web dengan Next.js dan backend Laravel untuk menelusuri daftar kos secara cepat.",
       stack: ["Next.js", "TypeScript", "Tailwind", "Laravel"],
-      href: "https://kos-hunter-cy7.vercel.app/dashboard",
+      href: "https://kosku-xi.vercel.app/dashboard",
       image: "/projects/image.png",
       visual: "devices",
     },
