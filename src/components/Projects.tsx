@@ -1,14 +1,41 @@
 "use client";
+"use client";
 
 import { useMemo, useState } from "react";
 import { site } from "@/data/site";
-import type { ProjectCategory } from "@/types";
+import type { Project, ProjectCategory } from "@/types";
 import SectionHeading from "./SectionHeading";
 import ProjectVisual from "./ProjectVisual";
-import { ArrowRightIcon } from "./Icons";
+import { ArrowUpRightIcon } from "./Icons";
 
 type Filter = "Semua" | ProjectCategory;
 const filters: Filter[] = ["Semua", "Sistem Bisnis", "Web App"];
+function ProjectPreview({ project }: { project: Project }) {
+  const [failed, setFailed] = useState(false);
+
+  const isLive =
+    /^https?:\/\//.test(project.href) && !project.href.includes("localhost");
+  const src =
+    project.image ??
+    (isLive
+      ? `https://image.thum.io/get/width/1200/crop/750/noanimate/${project.href}`
+      : null);
+
+  if (!src || failed) return <ProjectVisual variant={project.visual} />;
+
+  return (
+    <div className="relative aspect-[16/10] overflow-hidden rounded-2xl bg-slate-100 ring-1 ring-inset ring-slate-200/70">
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src={src}
+        alt={`Tampilan ${project.title}`}
+        loading="lazy"
+        onError={() => setFailed(true)}
+        className="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-[1.03]"
+      />
+    </div>
+  );
+}
 
 export default function Projects() {
   const [active, setActive] = useState<Filter>("Semua");
@@ -51,10 +78,18 @@ export default function Projects() {
           {visible.map((p) => (
             <article
               key={p.title}
-              className="group flex flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-2xs transition-all hover:-translate-y-0.5 hover:border-brand-200 hover:shadow-lg"
+              className="group relative flex flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-2xs transition-all hover:-translate-y-0.5 hover:border-brand-200 hover:shadow-lg"
             >
               <div className="p-3">
-                <ProjectVisual variant={p.visual} />
+                {p.image ? (
+                  <div className="relative aspect-[16/10] overflow-hidden rounded-2xl bg-slate-100 ring-1 ring-inset ring-slate-200/70">
+                    <div className="p-3">
+                    <ProjectPreview project={p} />
+                  </div>
+                  </div>
+                ) : (
+                  <ProjectVisual variant={p.visual} />
+                )}
               </div>
 
               <div className="flex flex-1 flex-col px-6 pb-2 pt-3">
@@ -85,12 +120,16 @@ export default function Projects() {
 
               <div className="mt-4 flex items-center justify-between border-t border-slate-200 px-6 py-4">
                 <p className="text-xs text-slate-500">{p.stack.join(" · ")}</p>
+                {/* after:absolute membuat seluruh kartu bisa diklik */}
                 <a
                   href={p.href}
-                  className="inline-flex items-center gap-1.5 text-sm font-semibold text-brand-600 hover:text-brand-700"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`Buka website ${p.title} di tab baru`}
+                  className="inline-flex items-center gap-1.5 text-sm font-semibold text-brand-600 hover:text-brand-700 after:absolute after:inset-0 after:content-['']"
                 >
-                  Minta Demo
-                  <ArrowRightIcon width={16} height={16} />
+                  Buka Website
+                  <ArrowUpRightIcon width={16} height={16} />
                 </a>
               </div>
             </article>

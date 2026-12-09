@@ -52,7 +52,8 @@ export interface Project {
   problem: string;
   solution: string;
   stack: string[];
-  href: string;
+  href: string;          // URL website yang sudah di-deploy
+  image?: string;        // opsional: screenshot, mis. "/projects/kos-hunter.png"
   visual: "dashboard" | "devices" | "table";
 }
 

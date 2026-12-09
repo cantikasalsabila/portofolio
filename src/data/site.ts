@@ -56,16 +56,16 @@ export const site: SiteConfig = {
   ],
 
   projects: [
-    {
+      {
       title: "Kos Hunter",
       category: "Web App",
       tag: "Web App",
       year: "2026",
-      problem: "Pencarian dan pengelolaan informasi kos masih tersebar dan tidak terpusat.", // [EDIT]
-      solution:
-        "Membangun platform web dengan Next.js dan backend Laravel untuk menelusuri daftar kos secara cepat.", // [EDIT]
+      problem: "Pencarian dan pengelolaan informasi kos masih tersebar dan tidak terpusat.",
+      solution: "Membangun platform web dengan Next.js dan backend Laravel untuk menelusuri daftar kos secara cepat.",
       stack: ["Next.js", "TypeScript", "Tailwind", "Laravel"],
-      href: "#kontak",
+      href: "https://kos-hunter-cy7.vercel.app/dashboard",
+      image: "/projects/image.png",
       visual: "devices",
     },
     {
@@ -73,8 +73,8 @@ export const site: SiteConfig = {
       category: "Web App",
       tag: "Pengalaman Industri",
       year: "2026",
-      problem: "[EDIT] Jelaskan masalah bisnis yang Anda selesaikan saat PKL di PT. Ganda Alam Makmur.",
-      solution: "[EDIT] Jelaskan solusi dan dampak yang Anda kerjakan sebagai Web Developer.",
+      problem: "Jelaskan masalah bisnis yang Anda selesaikan saat PKL di PT. Ganda Alam Makmur.",
+      solution: "Jelaskan solusi dan dampak yang Anda kerjakan sebagai Web Developer.",
       stack: ["Laravel", "MySQL"],
       href: "#kontak",
       visual: "dashboard",
