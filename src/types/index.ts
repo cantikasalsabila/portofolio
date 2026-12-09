@@ -69,7 +69,7 @@ export interface SiteConfig {
   shortName: string;
   role: string;
   availability: string;
-  headline: [string, string, string];
+  headline: [string, string];
   intro: string;
   cvUrl: string;
   email: string;

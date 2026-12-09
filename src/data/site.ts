@@ -12,7 +12,7 @@ export const site: SiteConfig = {
   role: "Full Stack Developer",
   availability: "Terbuka untuk Magang & Kolaborasi",
 
-  headline: ["Menghubungkan", "Kebutuhan Bisnis", "& Arsitektur Kode"],
+  headline: ["Halo", "Saya Cantika Salsabila"],
   intro:
     "Mahasiswa Sistem Informasi Bisnis & Full Stack Developer. Saya merancang alur sistem yang efisien dan membangun aplikasi web cepat, serta siap pakai untuk operasional nyata.",
 
@@ -47,12 +47,12 @@ export const site: SiteConfig = {
       icon: "server",
       items: ["Laravel", "MySQL", "REST API"], // [EDIT]
     },
-    {
-      title: "Sistem Bisnis",
-      subtitle: "Analisis & Arsitektur",
-      icon: "workflow",
-      items: ["Analisis Proses", "Perancangan ERD", "Flowchart & DFD"], // [EDIT]
-    },
+    // {
+    //   title: "Sistem Bisnis",
+    //   subtitle: "Analisis & Arsitektur",
+    //   icon: "workflow",
+    //   items: ["Analisis Proses", "Perancangan ERD", "Flowchart & DFD"], // [EDIT]
+    // },
   ],
 
   projects: [
@@ -68,29 +68,29 @@ export const site: SiteConfig = {
       image: "/projects/image.png",
       visual: "devices",
     },
-    {
-      title: "Aplikasi Web Praktik Kerja Industri",
-      category: "Web App",
-      tag: "Pengalaman Industri",
-      year: "2026",
-      problem: "Jelaskan masalah bisnis yang Anda selesaikan saat PKL di PT. Ganda Alam Makmur.",
-      solution: "Jelaskan solusi dan dampak yang Anda kerjakan sebagai Web Developer.",
-      stack: ["Laravel", "MySQL"],
-      href: "#kontak",
-      visual: "dashboard",
-    },
-    {
-      title: "Analisis HPP & Kartu Persediaan",
-      category: "Sistem Bisnis",
-      tag: "Studi Kasus",
-      year: "2026",
-      problem: "Perhitungan harga pokok penjualan membutuhkan pencatatan persediaan yang konsisten.", // [EDIT]
-      solution:
-        "Menyusun kartu persediaan dengan metode FIFO/LIFO/rata-rata untuk studi kasus WarungSync.", // [EDIT]
-      stack: ["Akuntansi", "Excel", "Analisis Proses"],
-      href: "#kontak",
-      visual: "table",
-    },
+    // {
+    //   title: "Aplikasi Web Praktik Kerja Industri",
+    //   category: "Web App",
+    //   tag: "Pengalaman Industri",
+    //   year: "2026",
+    //   problem: "Jelaskan masalah bisnis yang Anda selesaikan saat PKL di PT. Ganda Alam Makmur.",
+    //   solution: "Jelaskan solusi dan dampak yang Anda kerjakan sebagai Web Developer.",
+    //   stack: ["Laravel", "MySQL"],
+    //   href: "#kontak",
+    //   visual: "dashboard",
+    // },
+    // {
+    //   title: "Analisis HPP & Kartu Persediaan",
+    //   category: "Sistem Bisnis",
+    //   tag: "Studi Kasus",
+    //   year: "2026",
+    //   problem: "Perhitungan harga pokok penjualan membutuhkan pencatatan persediaan yang konsisten.", // [EDIT]
+    //   solution:
+    //     "Menyusun kartu persediaan dengan metode FIFO/LIFO/rata-rata untuk studi kasus WarungSync.", // [EDIT]
+    //   stack: ["Akuntansi", "Excel", "Analisis Proses"],
+    //   href: "#kontak",
+    //   visual: "table",
+    // },
   ],
 
   socials: [

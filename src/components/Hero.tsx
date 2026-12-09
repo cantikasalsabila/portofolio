@@ -1,15 +1,6 @@
+import Image from "next/image";
 import { site } from "@/data/site";
 import { BadgeCheckIcon } from "./Icons";
-
-function getInitials(name: string) {
-  return name
-    .split(" ")
-    .filter(Boolean)
-    .slice(0, 2)
-    .map((w) => w[0])
-    .join("")
-    .toUpperCase();
-}
 
 export default function Hero() {
   return (
@@ -26,8 +17,6 @@ export default function Hero() {
             {site.headline[0]}
             <br />
             {site.headline[1]}
-            <br />
-            {site.headline[2]}
           </h1>
 
           <p className="mt-6 max-w-xl text-base leading-relaxed text-slate-600 sm:text-lg">
@@ -52,26 +41,18 @@ export default function Hero() {
 
         {/* Foto + statistik */}
         <div
-          className="animate-fade-up order-1 lg:order-2"
+          className="animate-fade-up order-1 mx-auto w-full max-w-xs lg:order-2 lg:ml-auto lg:mr-0 lg:max-w-sm"
           style={{ animationDelay: "120ms" }}
         >
           <div className="rounded-3xl border border-slate-200 bg-white p-2.5 shadow-sm">
-            {/*
-              Ganti blok placeholder di bawah dengan foto Anda:
-              1. Simpan foto di /public/profile.jpg
-              2. import Image from "next/image"
-              3. <Image src="/profile.jpg" alt={site.name} width={800} height={800}
-                   priority className="aspect-square w-full rounded-2xl object-cover" />
-            */}
-            <div
-              role="img"
-              aria-label={`Foto profil ${site.name}`}
-              className="flex aspect-square w-full items-center justify-center rounded-2xl bg-gradient-to-br from-brand-100 via-brand-50 to-slate-100"
-            >
-              <span className="text-7xl font-extrabold tracking-tight text-brand-600/80 sm:text-8xl">
-                {getInitials(site.name)}
-              </span>
-            </div>
+            <Image
+              src="/foto-profile.jpeg"
+              alt={`Foto profil ${site.name}`}
+              width={800}
+              height={800}
+              priority
+              className="aspect-square w-full rounded-2xl object-cover object-top"
+            />
           </div>
 
           <div className="mt-3 grid grid-cols-2 gap-3">

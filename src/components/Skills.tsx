@@ -23,7 +23,7 @@ export default function Skills() {
         </p>
       </div>
 
-      <div className="mt-10 grid gap-5 md:grid-cols-3">
+      <div className="mt-10 grid gap-5 md:grid-cols-2">
         {site.skills.map((group) => {
           const Icon = icons[group.icon];
           return (
